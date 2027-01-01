@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "local.zenshi-request-toasts",
+  "name": "请求滚动提示",
+  "version": "0.1.1",
+  "publisher": "l0yce",
+  "license": "MIT",
+  "apiVersion": "1.0",
+  "engines": { "zenshi": ">=0.1.43 <1.0.0" },
+  "kind": "code",
+  "entry": "index.mjs",
+  "description": "在 Zenshi 桌面版右下角滚动显示每次模型请求的模型、耗时、供应商、输入输出 token 和成败。需要内置的嵌入式运行时。"
+}

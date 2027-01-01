@@ -1,0 +1,19 @@
+{
+  "name": "zenshi-request-toasts",
+  "version": "0.1.1",
+  "description": "请求滚动提示：在 Zenshi 桌面版右下角显示模型、耗时、供应商、输入输出 token 和成败。需要内置的嵌入式运行时。",
+  "author": "l0yce",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/l0yce/zenshi-request-toasts.git"
+  },
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "main": "index.mjs",
+  "files": ["zenshi-plugin.json", "index.mjs", "desktop.mjs", "renderer.mjs", "docs/screenshots"],
+  "scripts": {
+    "build": "node --check index.mjs && node --check desktop.mjs && node --check renderer.mjs",
+    "test": "node --test test.mjs"
+  }
+}
